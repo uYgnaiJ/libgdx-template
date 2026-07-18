@@ -1,9 +1,15 @@
 plugins {
     id("java")
+    application
 }
 
 group = "cloud.n349"
 version = "1.0-SNAPSHOT"
+
+application {
+    mainClass.set("cloud.n349.DesktopLauncher")
+    applicationDefaultJvmArgs = listOf("-XstartOnFirstThread")
+}
 
 repositories {
     mavenCentral()
